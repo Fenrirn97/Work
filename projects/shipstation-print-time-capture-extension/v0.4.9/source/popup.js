@@ -1,3 +1,8 @@
+/* Copyright (c) 2026 Fenrirs (GitHub: Fenrirn97)
+ * All rights reserved for original copyrightable contributions.
+ * See LICENSE. Third-party rights are unaffected.
+ */
+
 const captureButton = document.getElementById("capture");
 const diagnosticButton = document.getElementById("diagnostic");
 const statusBox = document.getElementById("status");
