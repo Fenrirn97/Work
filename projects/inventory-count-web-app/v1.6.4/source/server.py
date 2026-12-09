@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 Fenrirs (GitHub: Fenrirn97)
+# All rights reserved for original copyrightable contributions.
+# See LICENSE. Third-party rights are unaffected.
+
 """Local, dependency-free Python web server for the Inventory Count Web App."""
 
 from __future__ import annotations

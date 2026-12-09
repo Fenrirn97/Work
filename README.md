@@ -54,3 +54,9 @@ Python application development · JavaScript interfaces · Flask web workflows �
 These examples are relevant to backend, full-stack, integration, QA, data, and business-automation work. They do not imply experience with React, TypeScript, cloud architecture, distributed systems, or enterprise CI/CD.
 
 [Complete project index](projects/README.md)
+
+## Developer and copyright
+
+**Developer:** [Fenrirs (Fenrirn97)](https://github.com/Fenrirn97)  
+**Copyright:** © 2026 Fenrirs (GitHub: Fenrirn97). All rights reserved for original copyrightable contributions.  
+**License:** Proprietary; see [LICENSE](LICENSE). Third-party components retain their respective licenses. Existing rights and agreements are unaffected.

@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Fenrirs (GitHub: Fenrirn97)
+# All rights reserved for original copyrightable contributions.
+# See LICENSE. Third-party rights are unaffected.
+
 
 """Local Python web app. Run with START.cmd or python app.py."""
 

@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Fenrirs (GitHub: Fenrirn97)
+# All rights reserved for original copyrightable contributions.
+# See LICENSE. Third-party rights are unaffected.
+
 """Amazon Data Extractor v0.6.3.3.
 
 The web app keeps two jobs separate:
